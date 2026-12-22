@@ -8,6 +8,7 @@
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#1d181b;--card:#2a2327;--ink:#fbeff1;--mut:#b9acb2;--line:#463b41;--blue:#7fb0ff;--sky:#2d4a7a;--red:#ff8492;--on:#14213a;--soff:#5b4a2c;--warn:#50262d}}
 :root[data-theme=dark]{color-scheme:dark;--bg:#1d181b;--card:#2a2327;--ink:#fbeff1;--mut:#b9acb2;--line:#463b41;--blue:#7fb0ff;--sky:#2d4a7a;--red:#ff8492;--on:#14213a;--soff:#5b4a2c;--warn:#50262d}
 *{box-sizing:border-box;min-width:0}
+html{min-height:calc(100% + env(safe-area-inset-top,0px))}
 body{margin:0;-webkit-text-size-adjust:100%;background:var(--bg);color:var(--ink);font:16px/1.5 Nunito,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
 h1,h2,h3{font-family:Unbounded,Nunito,sans-serif;font-weight:600;line-height:1.15;margin:0}h2{font-size:20px}h3{font-size:16px}p{margin:0}
 button,input,select,textarea{font:inherit;color:inherit;font-size:16px}
